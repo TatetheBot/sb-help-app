@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SB-Help – Hilfe finden in Saarbrücken | Kostenlose Android-App</title>
+<meta name="description" content="SB-Help ist eine kostenlose Android-App: Tafel, Kleiderkammern, Notschlafstellen, Wärmestube und Beratung in Saarbrücken – mit Öffnungszeiten, Entfernung und Route. Ohne Anmeldung, ohne Datensammlung.">
+<style>
+  :root{--lila:#2B1870;--lila-hell:#E9E3F8;--gelb:#F2B33D;--text:#17131F;--grau:#4A4458;--hg:#FBF8F2;--weiss:#fff}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:var(--hg);line-height:1.55;font-size:18px}
+  a{color:var(--lila)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header.top{background:var(--lila);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#fff;text-decoration:none}
+  .logo span.mark{width:38px;height:38px;border-radius:10px;background:var(--gelb);color:var(--lila);display:flex;align-items:center;justify-content:center;font-size:16px}
+  .nav nav{display:flex;gap:18px;flex-wrap:wrap}
+  .nav nav a{color:#E4DDF7;text-decoration:none;font-size:16px}
+  .nav nav a:hover{color:#fff;text-decoration:underline}
+  .hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:40px 0 56px}
+  .hero-text{flex:999 1 420px;min-width:0}
+  .hero h1{font-size:clamp(40px,7vw,68px);line-height:1.02;margin:0 0 16px;letter-spacing:-.02em}
+  .hero p.lead{font-size:clamp(18px,2.4vw,22px);color:#E4DDF7;margin:0 0 28px;max-width:560px}
+  .btn{display:inline-flex;align-items:center;gap:12px;background:var(--gelb);color:var(--text);font-weight:700;font-size:20px;padding:16px 26px;border-radius:14px;text-decoration:none;min-height:56px}
+  .btn:hover{background:#ffc75a}
+  .btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .meta{margin-top:12px;font-size:15px;color:#D6CCF2}
+  .qrbox{flex:1 1 240px;max-width:280px;background:#fff;color:var(--text);border-radius:20px;padding:22px;text-align:center}
+  .qrbox svg{width:100%;max-width:200px;height:auto;display:block;margin:10px auto}
+  .qrbox strong{display:block;font-size:18px;color:var(--lila)}
+  .qrbox small{display:block;font-size:14px;color:var(--grau)}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .badge{border:2px solid #fff;border-radius:999px;padding:5px 14px;font-size:15px;font-weight:700}
+  section{padding:56px 0}
+  section h2{font-size:clamp(28px,4vw,38px);margin:0 0 10px;color:var(--lila);line-height:1.15}
+  section p.intro{margin:0 0 28px;color:var(--grau);max-width:680px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:#fff;border-radius:16px;padding:22px;border:1px solid #E4DDF7}
+  .card h3{margin:10px 0 6px;font-size:20px}
+  .card p{margin:0;color:var(--grau);font-size:16px}
+  .card svg{width:34px;height:34px}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+  .steps li{counter-increment:s;background:#fff;border-radius:16px;padding:18px 20px 18px 74px;position:relative;border:1px solid #E4DDF7}
+  .steps li::before{content:counter(s);position:absolute;left:20px;top:16px;width:38px;height:38px;border-radius:50%;background:var(--lila);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .steps li strong{display:block;font-size:19px}
+  .steps li span{color:var(--grau);font-size:16px}
+  .faq details{background:#fff;border-radius:14px;padding:16px 20px;border:1px solid #E4DDF7;margin-bottom:12px}
+  .faq summary{font-weight:700;cursor:pointer;font-size:18px}
+  .faq details p{margin:10px 0 0;color:var(--grau);font-size:16px}
+  .alt{background:#fff}
+  .notruf{background:var(--gelb);padding:22px 0}
+  .notruf p{margin:0;font-size:clamp(20px,3vw,26px);font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .notruf a{color:var(--text)}
+  footer{background:var(--text);color:#D9D4E3;padding:40px 0;font-size:15px}
+  footer a{color:#fff}
+  .legal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+  .legal h3{color:#fff;margin:0 0 8px;font-size:18px}
+  .legal p{margin:0 0 10px}
+  .placeholder{background:#FFF3C4;color:#17131F;padding:0 4px;border-radius:4px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="nav">
+      <a class="logo" href="#"><span class="mark">SB</span>SB-Help</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#funktionen">Funktionen</a>
+        <a href="#installation">Installation</a>
+        <a href="#fragen">Fragen</a>
+        <a href="#helfen">Helfen</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Hilfe finden in Saarbrücken.</h1>
+        <p class="lead">Essen, Kleidung, ein Schlafplatz oder jemand zum Reden: SB-Help zeigt dir, wo es Hilfe gibt – und ob gerade geöffnet ist.</p>
+        <a class="btn" href="https://github.com/TatetheBot/sb-help-app/releases/latest/download/SB-Help.apk" data-goatcounter-click="download-apk" data-goatcounter-title="App-Download">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+          App kostenlos herunterladen
+        </a>
+        <div class="meta">Für Android-Handys und -Tablets · ca. 7 MB · <a href="#installation" style="color:#fff">So installierst du sie</a></div>
+        <div class="badges">
+          <span class="badge">Kostenlos</span>
+          <span class="badge">Ohne Anmeldung</span>
+          <span class="badge">Keine Datensammlung</span>
+          <span class="badge">4 Sprachen</span>
+        </div>
+      </div>
+      <div class="qrbox">
+        <strong>Am Computer?</strong>
+        <svg role="img" aria-label="QR-Code zu dieser Webseite" viewBox="0 0 33 33" shape-rendering="crispEdges"><rect width="33" height="33" fill="#fff"/><path fill="#2B1870" d="M2 2h7v1h-7zM11 2h11v1h-11zM24 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM10 3h3v1h-3zM15 3h3v1h-3zM19 3h1v1h-1zM21 3h1v1h-1zM24 3h1v1h-1zM30 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM24 4h1v1h-1zM26 4h3v1h-3zM30 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM12 5h2v1h-2zM16 5h3v1h-3zM20 5h3v1h-3zM24 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM10 6h1v1h-1zM16 6h2v1h-2zM21 6h1v1h-1zM24 6h1v1h-1zM26 6h3v1h-3zM30 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM11 7h2v1h-2zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h4v1h-4zM24 7h1v1h-1zM30 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h7v1h-7zM13 9h1v1h-1zM15 9h7v1h-7zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM17 10h3v1h-3zM21 10h2v1h-2zM26 10h1v1h-1zM29 10h1v1h-1zM3 11h1v1h-1zM5 11h3v1h-3zM9 11h1v1h-1zM11 11h1v1h-1zM14 11h3v1h-3zM18 11h2v1h-2zM22 11h1v1h-1zM24 11h1v1h-1zM27 11h1v1h-1zM30 11h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM8 12h2v1h-2zM12 12h1v1h-1zM16 12h1v1h-1zM19 12h2v1h-2zM23 12h4v1h-4zM28 12h3v1h-3zM4 13h1v1h-1zM10 13h2v1h-2zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h3v1h-3zM22 13h2v1h-2zM29 13h1v1h-1zM2 14h2v1h-2zM8 14h2v1h-2zM11 14h1v1h-1zM15 14h1v1h-1zM18 14h3v1h-3zM22 14h3v1h-3zM27 14h1v1h-1zM29 14h2v1h-2zM4 15h4v1h-4zM9 15h1v1h-1zM14 15h3v1h-3zM18 15h1v1h-1zM22 15h3v1h-3zM27 15h1v1h-1zM30 15h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM13 16h2v1h-2zM16 16h1v1h-1zM18 16h2v1h-2zM22 16h1v1h-1z
