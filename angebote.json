@@ -1,49 +1,13 @@
-{
-  "angebote": [
-    {
-      "name": "Tafel Homburg – Ausgabestelle Homburg",
-      "kategorie": "Essen",
-      "adresse": "Inastraße 1, 66424 Homburg",
-      "zeiten": "Di + Fr 11-13 Uhr (Tag je nach Endnummer des Tafelausweises)",
-      "telefon": "06841 9598987",
-      "lat": 49.330868, "lon": 7.326889,
-      "oeffnung": [{"tage": [2,5], "von": "11:00", "bis": "13:00"}]
-    },
-    {
-      "name": "Tafel Homburg – Ausgabestelle St. Ingbert",
-      "kategorie": "Essen",
-      "adresse": "Elversberger Str. 53 (Mathildenstift, Rückseite), 66386 St. Ingbert",
-      "zeiten": "Mi 14:30-15:30 Uhr",
-      "telefon": "0176 43101931",
-      "lat": 49.288758, "lon": 7.111193,
-      "oeffnung": [{"tage": [3], "von": "14:30", "bis": "15:30"}]
-    },
-    {
-      "name": "Neunkircher Tafel",
-      "kategorie": "Essen",
-      "adresse": "Steinwaldstraße 123, 66538 Neunkirchen",
-      "zeiten": "Di-Fr ab 14 Uhr, Tag je nach Haushalt, 3 € pro Ausgabe. GESCHLOSSEN 21.12.-01.01. Anmeldung Mo + Mi 9-10 Uhr, Caritas, Hüttenbergstr. 42",
-      "telefon": "06821 920957",
-      "lat": 49.339984, "lon": 7.194255,
-      "oeffnung": []
-    },
-    {
-      "name": "Eppelborner Tafelrunde",
-      "kategorie": "Essen",
-      "adresse": "Eppelborn (Ausgabeort bitte telefonisch erfragen)",
-      "zeiten": "Mi 13:30-16 Uhr",
-      "telefon": "0160 97009638",
-      "oeffnung": [{"tage": [3], "von": "13:30", "bis": "16:00"}]
-    },
-    {
-      "name": "Tafel St. Wendel",
-      "kategorie": "Essen",
-      "adresse": "Kelsweilerstraße 15, 66606 St. Wendel",
-      "zeiten": "Mi, Do, Fr 12-13:30 Uhr. Anmeldung bei der Caritas, Luisenstraße 2-14",
-      "telefon": "06851 8024847",
-      "lat": 49.470062, "lon": 7.168150,
-      "oeffnung": [{"tage": [3,4,5], "von": "12:00", "bis": "13:30"}]
-    }
-  ],
-  "entfernt": []
-}
+{"angebote":[
+{"name":"Tafel Homburg – Ausgabestelle Homburg","kategorie":"Essen","adresse":"Inastraße 1, 66424 Homburg","zeiten":"Di + Fr 11-13 Uhr (Tag je nach Endnummer des Tafelausweises)","telefon":"06841 9598987","lat":49.330868,"lon":7.326889,"oeffnung":[{"tage":[2,5],"von":"11:00","bis":"13:00"}]},
+{"name":"Tafel Homburg – Ausgabestelle St. Ingbert","kategorie":"Essen","adresse":"Elversberger Str. 53 (Mathildenstift, Rückseite), 66386 St. Ingbert","zeiten":"Mi 14:30-15:30 Uhr","telefon":"0176 43101931","lat":49.288758,"lon":7.111193,"oeffnung":[{"tage":[3],"von":"14:30","bis":"15:30"}]},
+{"name":"Neunkircher Tafel","kategorie":"Essen","adresse":"Steinwaldstraße 123, 66538 Neunkirchen","zeiten":"Di-Fr ab 14 Uhr, Tag je nach Haushalt, 3 € pro Ausgabe. GESCHLOSSEN 21.12.-01.01. Anmeldung Mo + Mi 9-10 Uhr, Caritas, Hüttenbergstr. 42","telefon":"06821 920957","lat":49.339984,"lon":7.194255,"oeffnung":[]},
+{"name":"Eppelborner Tafelrunde","kategorie":"Essen","adresse":"Eppelborn (Ausgabeort bitte telefonisch erfragen)","zeiten":"Mi 13:30-16 Uhr","telefon":"0160 97009638","oeffnung":[{"tage":[3],"von":"13:30","bis":"16:00"}]},
+{"name":"Tafel St. Wendel","kategorie":"Essen","adresse":"Kelsweilerstraße 15, 66606 St. Wendel","zeiten":"Mi, Do, Fr 12-13:30 Uhr. Anmeldung bei der Caritas, Luisenstraße 2-14","telefon":"06851 8024847","lat":49.470062,"lon":7.16815,"oeffnung":[{"tage":[3,4,5],"von":"12:00","bis":"13:30"}]},
+{"name":"Tafel Saarlouis","kategorie":"Essen","adresse":"Pavillonstraße 45, 66740 Saarlouis","zeiten":"Di ab 13 Uhr, gestaffelt nach Haushaltsgröße (große Haushalte zuerst, 1 Person 15:15-16:30)","telefon":"06831 93990","lat":49.319812,"lon":6.754104,"oeffnung":[{"tage":[2],"von":"13:00","bis":"16:30"}]},
+{"name":"Tafel Dillingen","kategorie":"Essen","adresse":"De-Lenoncourt-Straße 2, 66763 Dillingen","zeiten":"Fr 13-16 Uhr","telefon":"06831 93990","lat":49.351925,"lon":6.724392,"oeffnung":[{"tage":[5],"von":"13:00","bis":"16:00"}]},
+{"name":"Tafel Lebach","kategorie":"Essen","adresse":"Mottener Straße 3, 66822 Lebach","zeiten":"Do 13-16 Uhr. Neuanmeldung nur, wenn Plätze frei werden","telefon":"0176 19399188","lat":49.410845,"lon":6.910582,"oeffnung":[{"tage":[4],"von":"13:00","bis":"16:00"}]},
+{"name":"Tafel Wadern","kategorie":"Essen","adresse":"Gerichtsstraße 12a, 66687 Wadern","zeiten":"Di 12:30-15 Uhr","telefon":"0176 19399181","lat":49.539134,"lon":6.885343,"oeffnung":[{"tage":[2],"von":"12:30","bis":"15:00"}]},
+{"name":"Tafel Losheim am See","kategorie":"Essen","adresse":"Saalbau, Weiskirchener Str. 9, 66679 Losheim am See","zeiten":"Di 13-15 Uhr","telefon":"0176 19399181","lat":49.509141,"lon":6.744841,"oeffnung":[{"tage":[2],"von":"13:00","bis":"15:00"}]},
+{"name":"Tafel Merzig","kategorie":"Essen","adresse":"Am Feldchen 10, 66663 Merzig","zeiten":"Mo + Fr 14-15:30 Uhr","telefon":"0152 2842426","lat":49.443199,"lon":6.640458,"oeffnung":[{"tage":[1,5],"von":"14:00","bis":"15:30"}]}
+],"entfernt":[]}
