@@ -22,7 +22,7 @@
       "name": "Neunkircher Tafel",
       "kategorie": "Essen",
       "adresse": "Steinwaldstraße 123, 66538 Neunkirchen",
-      "zeiten": "Di-Fr ab 14 Uhr, Tag je nach Haushalt, 3 € pro Ausgabe. Anmeldung Mo + Mi 9-10 Uhr, Caritas, Hüttenbergstr. 42",
+      "zeiten": "Di-Fr ab 14 Uhr, Tag je nach Haushalt, 3 € pro Ausgabe. GESCHLOSSEN 21.12.-01.01. Anmeldung Mo + Mi 9-10 Uhr, Caritas, Hüttenbergstr. 42",
       "telefon": "06821 920957",
       "lat": 49.339984, "lon": 7.194255,
       "oeffnung": []
@@ -34,6 +34,15 @@
       "zeiten": "Mi 13:30-16 Uhr",
       "telefon": "0160 97009638",
       "oeffnung": [{"tage": [3], "von": "13:30", "bis": "16:00"}]
+    },
+    {
+      "name": "Tafel St. Wendel",
+      "kategorie": "Essen",
+      "adresse": "Kelsweilerstraße 15, 66606 St. Wendel",
+      "zeiten": "Mi, Do, Fr 12-13:30 Uhr. Anmeldung bei der Caritas, Luisenstraße 2-14",
+      "telefon": "06851 8024847",
+      "lat": 49.470062, "lon": 7.168150,
+      "oeffnung": [{"tage": [3,4,5], "von": "12:00", "bis": "13:30"}]
     }
   ],
   "entfernt": []
