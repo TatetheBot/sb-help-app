@@ -1,4 +1,29 @@
 {
-  "angebote": [],
+  "angebote": [
+    {
+      "name": "Tafel Homburg – Ausgabestelle Homburg",
+      "kategorie": "Essen",
+      "adresse": "Inastraße 1, 66424 Homburg",
+      "zeiten": "Di + Fr 11-13 Uhr (Tag je nach Endnummer des Tafelausweises)",
+      "telefon": "06841 9598987",
+      "lat": 49.330868,
+      "lon": 7.326889,
+      "oeffnung": [
+        {"tage": [2,5], "von": "11:00", "bis": "13:00"}
+      ]
+    },
+    {
+      "name": "Tafel Homburg – Ausgabestelle St. Ingbert",
+      "kategorie": "Essen",
+      "adresse": "Elversberger Str. 53 (Mathildenstift, Rückseite), 66386 St. Ingbert",
+      "zeiten": "Mi 14:30-15:30 Uhr",
+      "telefon": "0176 43101931",
+      "lat": 49.288758,
+      "lon": 7.111193,
+      "oeffnung": [
+        {"tage": [3], "von": "14:30", "bis": "15:30"}
+      ]
+    }
+  ],
   "entfernt": []
 }
