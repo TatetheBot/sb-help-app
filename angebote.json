@@ -6,11 +6,8 @@
       "adresse": "Inastraße 1, 66424 Homburg",
       "zeiten": "Di + Fr 11-13 Uhr (Tag je nach Endnummer des Tafelausweises)",
       "telefon": "06841 9598987",
-      "lat": 49.330868,
-      "lon": 7.326889,
-      "oeffnung": [
-        {"tage": [2,5], "von": "11:00", "bis": "13:00"}
-      ]
+      "lat": 49.330868, "lon": 7.326889,
+      "oeffnung": [{"tage": [2,5], "von": "11:00", "bis": "13:00"}]
     },
     {
       "name": "Tafel Homburg – Ausgabestelle St. Ingbert",
@@ -18,11 +15,25 @@
       "adresse": "Elversberger Str. 53 (Mathildenstift, Rückseite), 66386 St. Ingbert",
       "zeiten": "Mi 14:30-15:30 Uhr",
       "telefon": "0176 43101931",
-      "lat": 49.288758,
-      "lon": 7.111193,
-      "oeffnung": [
-        {"tage": [3], "von": "14:30", "bis": "15:30"}
-      ]
+      "lat": 49.288758, "lon": 7.111193,
+      "oeffnung": [{"tage": [3], "von": "14:30", "bis": "15:30"}]
+    },
+    {
+      "name": "Neunkircher Tafel",
+      "kategorie": "Essen",
+      "adresse": "Steinwaldstraße 123, 66538 Neunkirchen",
+      "zeiten": "Di-Fr ab 14 Uhr, Tag je nach Haushalt, 3 € pro Ausgabe. Anmeldung Mo + Mi 9-10 Uhr, Caritas, Hüttenbergstr. 42",
+      "telefon": "06821 920957",
+      "lat": 49.339984, "lon": 7.194255,
+      "oeffnung": []
+    },
+    {
+      "name": "Eppelborner Tafelrunde",
+      "kategorie": "Essen",
+      "adresse": "Eppelborn (Ausgabeort bitte telefonisch erfragen)",
+      "zeiten": "Mi 13:30-16 Uhr",
+      "telefon": "0160 97009638",
+      "oeffnung": [{"tage": [3], "von": "13:30", "bis": "16:00"}]
     }
   ],
   "entfernt": []
