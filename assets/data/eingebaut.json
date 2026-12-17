@@ -1,0 +1,543 @@
+{
+"hinweis": "Eingebaute Saarbrücker Stellen aus der App (MainActivity.kt, Stand 17.12.2026). Online-Einträge mit gleichem Namen in angebote.json ersetzen sie, wie in der App.",
+"angebote": [
+{
+"name": "Tafel Saarbrücken – Lebensmittelausgabe",
+"kategorie": "Essen",
+"adresse": "Im Etzel 2, 66115 Saarbrücken",
+"zeiten": "Mo–Fr 14:00–16:00 Uhr",
+"telefon": "0681 9389550",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5
+],
+"von": "14:00",
+"bis": "16:00"
+}
+]
+},
+{
+"name": "Tafel Saarbrücken – Büro",
+"kategorie": "Essen",
+"adresse": "Burbacher Markt 6, 66115 Saarbrücken",
+"zeiten": "Mo–Fr 8:00–12:00 Uhr",
+"telefon": "0681 9389550",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5
+],
+"von": "08:00",
+"bis": "12:00"
+}
+]
+},
+{
+"name": "Sozialkaufhaus Brauchbar (Diakonie)",
+"kategorie": "Kleidung",
+"adresse": "Johannisstraße 4, 66111 Saarbrücken",
+"zeiten": "Mo, Mi, Fr 9:00–11:30, Do 14:00–15:30 Uhr",
+"telefon": "0681 3898335",
+"oeffnung": [
+{
+"tage": [
+1,
+3,
+5
+],
+"von": "09:00",
+"bis": "11:30"
+},
+{
+"tage": [
+4
+],
+"von": "14:00",
+"bis": "15:30"
+}
+]
+},
+{
+"name": "Kleiderkammer Dudweiler (AWO)",
+"kategorie": "Kleidung",
+"adresse": "Gärtnerstraße 1, 66125 Saarbrücken",
+"zeiten": "Zeiten bitte telefonisch erfragen",
+"telefon": "06897 767269",
+"oeffnung": []
+},
+{
+"name": "Wertstatt in der Bogenhalle",
+"kategorie": "Kleidung",
+"adresse": "Am Holzbrunnen 4, 66121 Saarbrücken",
+"zeiten": "Mo–Fr 10:00–15:00 Uhr",
+"telefon": "0681 38363109",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5
+],
+"von": "10:00",
+"bis": "15:00"
+}
+]
+},
+{
+"name": "Wertstatt Burbach",
+"kategorie": "Kleidung",
+"adresse": "Bergstraße 60, 66115 Saarbrücken",
+"zeiten": "Mo–Fr 9:00–16:00 Uhr",
+"telefon": "0681 935560 42",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5
+],
+"von": "09:00",
+"bis": "16:00"
+}
+]
+},
+{
+"name": "Kältebus – Notschlafzelt (Dez–März)",
+"kategorie": "Wohnen",
+"adresse": "Römerkastell, 66121 Saarbrücken",
+"zeiten": "Täglich 21:00–6:00 Uhr",
+"telefon": "01515 6349143",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"von": "21:00",
+"bis": "06:00"
+}
+]
+},
+{
+"name": "Notschlafstelle (AWO)",
+"kategorie": "Wohnen",
+"adresse": "Brückenstraße 26, 66115 Saarbrücken",
+"zeiten": "7:00–13:00 Uhr für alle, 18:00–22:00 Uhr Übernachtung",
+"telefon": "0681 76180022",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"von": "07:00",
+"bis": "13:00"
+},
+{
+"tage": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"von": "18:00",
+"bis": "22:00"
+}
+]
+},
+{
+"name": "Bruder-Konrad-Haus (Männer)",
+"kategorie": "Wohnen",
+"adresse": "Fichtestraße 5–7, 66111 Saarbrücken",
+"zeiten": "Rund um die Uhr",
+"telefon": "0681 938130",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"von": "00:00",
+"bis": "24:00"
+}
+]
+},
+{
+"name": "Herberge zur Heimat (Männer)",
+"kategorie": "Wohnen",
+"adresse": "Am Ludwigsplatz 9, 66117 Saarbrücken",
+"zeiten": "Rund um die Uhr",
+"telefon": "0681 52801",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"von": "00:00",
+"bis": "24:00"
+}
+]
+},
+{
+"name": "Elisabeth-Zillken-Haus (Frauen + Kinder)",
+"kategorie": "Wohnen",
+"adresse": "Adresse nur telefonisch (Schutzhaus)",
+"zeiten": "Rund um die Uhr",
+"telefon": "0681 910270",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"von": "00:00",
+"bis": "24:00"
+}
+]
+},
+{
+"name": "Stadt: Notunterbringung bei Wohnungslosigkeit",
+"kategorie": "Wohnen",
+"adresse": "Kohlwaagstraße 4 (Haus Berlin), 66111 Saarbrücken",
+"zeiten": "Nach Terminvereinbarung",
+"telefon": "0681 9053295",
+"oeffnung": []
+},
+{
+"name": "SOS Jugenddienst (ca. 14–27 Jahre)",
+"kategorie": "Wohnen",
+"adresse": "Karcherstraße 18, 66111 Saarbrücken",
+"zeiten": "Mo 12:00–14:00, Di 10:00–14:00 Uhr",
+"telefon": "0681 93652555",
+"oeffnung": [
+{
+"tage": [
+1
+],
+"von": "12:00",
+"bis": "14:00"
+},
+{
+"tage": [
+2
+],
+"von": "10:00",
+"bis": "14:00"
+}
+]
+},
+{
+"name": "Get on – SOS-Kinderdorf (15–25 Jahre)",
+"kategorie": "Wohnen",
+"adresse": "Karcherstraße 9, 66111 Saarbrücken",
+"zeiten": "Di 10–15, Mi 9–12:30, Do 10–15 Uhr",
+"telefon": "0681 94757101",
+"oeffnung": [
+{
+"tage": [
+2,
+4
+],
+"von": "10:00",
+"bis": "15:00"
+},
+{
+"tage": [
+3
+],
+"von": "09:00",
+"bis": "12:30"
+}
+]
+},
+{
+"name": "Caritas – Allgemeine Sozialberatung",
+"kategorie": "Beratung",
+"adresse": "Johannisstraße 2, 66111 Saarbrücken",
+"zeiten": "Mo–Do 8:00–12:30 & 13:30–16:00, Fr 8:00–12:30 Uhr",
+"telefon": "0681 309060",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4
+],
+"von": "08:00",
+"bis": "12:30"
+},
+{
+"tage": [
+1,
+2,
+3,
+4
+],
+"von": "13:30",
+"bis": "16:00"
+},
+{
+"tage": [
+5
+],
+"von": "08:00",
+"bis": "12:30"
+}
+]
+},
+{
+"name": "Haus der Diakonie – auch Postadresse für Wohnungslose",
+"kategorie": "Beratung",
+"adresse": "Johannisstraße 6, 66111 Saarbrücken",
+"zeiten": "Mo, Mi, Fr 9:00–11:30, Do 14:00–15:30 Uhr",
+"telefon": "0681 3898330",
+"oeffnung": [
+{
+"tage": [
+1,
+3,
+5
+],
+"von": "09:00",
+"bis": "11:30"
+},
+{
+"tage": [
+4
+],
+"von": "14:00",
+"bis": "15:30"
+}
+]
+},
+{
+"name": "Sucht- und Drogenberatung (Gesundheitsamt)",
+"kategorie": "Beratung",
+"adresse": "Stengelstraße 10–12, 66117 Saarbrücken",
+"zeiten": "Mo–Fr 8:30–12, Mo–Mi 13:30–15, Do 13:30–17:30 Uhr",
+"telefon": "0681 5065338",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5
+],
+"von": "08:30",
+"bis": "12:00"
+},
+{
+"tage": [
+1,
+2,
+3
+],
+"von": "13:30",
+"bis": "15:00"
+},
+{
+"tage": [
+4
+],
+"von": "13:30",
+"bis": "17:30"
+}
+]
+},
+{
+"name": "Drogenhilfezentrum (DHZ) – Beratung, Kontaktladen, Essen",
+"kategorie": "Beratung",
+"adresse": "Brauerstraße 39, 66123 Saarbrücken",
+"zeiten": "Mo–Sa 10:00–18:30, So + Feiertage 13:00–17:00 Uhr",
+"telefon": "0681 938180",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"von": "10:00",
+"bis": "18:30"
+},
+{
+"tage": [
+7
+],
+"von": "13:00",
+"bis": "17:00"
+}
+]
+},
+{
+"name": "Bahnhofsmission Saarbrücken – Hilfe am Hauptbahnhof",
+"kategorie": "Beratung",
+"adresse": "Hauptbahnhof Saarbrücken, Gleis 5/12, 66111 Saarbrücken",
+"zeiten": "Mo-Fr 8-18 Uhr, Sa 8-13 Uhr",
+"telefon": "0681 31850",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+3,
+4,
+5
+],
+"von": "08:00",
+"bis": "18:00"
+},
+{
+"tage": [
+6
+],
+"von": "08:00",
+"bis": "13:00"
+}
+]
+},
+{
+"name": "Saarbrücker Wärmestube – Frühstück, Essen, Duschen, Wäsche",
+"kategorie": "Tagestreff",
+"adresse": "Trierer Straße 64, 66111 Saarbrücken",
+"zeiten": "Okt–Apr: Mo, Di, Fr–So 9–16, Do 9:30–16 Uhr (Mi nur Sonderangebote). Mai–Okt: So geschlossen",
+"telefon": "0681 4163529",
+"oeffnung": [
+{
+"tage": [
+1,
+2,
+5,
+6,
+7
+],
+"von": "09:00",
+"bis": "16:00"
+},
+{
+"tage": [
+4
+],
+"von": "09:30",
+"bis": "16:00"
+}
+]
+},
+{
+"name": "Praxis für medizinische Grundversorgung (Haus der Diakonie)",
+"kategorie": "Medizin",
+"adresse": "Johannisstraße 6, 66111 Saarbrücken",
+"zeiten": "Mi 9–12 Uhr, für Menschen ohne Wohnung",
+"telefon": "0681 3898322",
+"oeffnung": [
+{
+"tage": [
+3
+],
+"von": "09:00",
+"bis": "12:00"
+}
+]
+},
+{
+"name": "Ingos kleine Kältehilfe – warmes Essen",
+"kategorie": "Essen",
+"adresse": "Stengelstraße 30, 66117 Saarbrücken",
+"zeiten": "Nov–Apr: Mo, Mi, Do, Fr, So 20–21:30 Uhr (Einlass bis 21:15). Mai–Okt: Mo, Mi, Fr",
+"telefon": "0174 9117841",
+"oeffnung": [
+{
+"tage": [
+1,
+3,
+4,
+5,
+7
+],
+"von": "20:00",
+"bis": "21:30"
+}
+]
+},
+{
+"name": "Bürgeramt City",
+"kategorie": "Amt",
+"adresse": "Gerberstraße 4, 66111 Saarbrücken",
+"zeiten": "Mo–Di 7:30–15, Mi + Fr 7:30–12, Do 7:30–18 Uhr",
+"telefon": "0681 9050",
+"oeffnung": [
+{
+"tage": [
+1,
+2
+],
+"von": "07:30",
+"bis": "15:00"
+},
+{
+"tage": [
+3,
+5
+],
+"von": "07:30",
+"bis": "12:00"
+},
+{
+"tage": [
+4
+],
+"von": "07:30",
+"bis": "18:00"
+}
+]
+}
+]
+}
