@@ -63,7 +63,9 @@
     var zu = a.geschlossen || [];
     if (zu.indexOf(j.datum) >= 0) return { art: 'zu', text: 'Heute geschlossen' };
     var oe = a.oeffnung || [];
-    if (!oe.length) return { art: 'unbekannt', text: 'Zeiten bitte erfragen' };
+    if (!oe.length) return /Termin/.test(a.zeiten || '')
+      ? { art: 'unbekannt', text: 'Nur mit Termin' }
+      : { art: 'unbekannt', text: 'Zeiten bitte erfragen' };
     var gestern = j.tag === 1 ? 7 : j.tag - 1, offenBis = null;
     oe.forEach(function (f) {
       var von = minuten(f.von), bis = minuten(f.bis), tage = f.tage || [];
