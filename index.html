@@ -1,210 +1,287 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SB-Help – Hilfe finden im Saarland | Kostenlose Android-App</title>
-<meta name="description" content="SB-Help ist eine kostenlose Android-App: Tafel, Kleiderkammern, Notschlafstellen, Wärmestube und Beratung im Saarland – mit Öffnungszeiten, Entfernung und Route. Ohne Anmeldung, die App sammelt keine Daten.">
-<style>
-  :root{--lila:#2B1870;--lila-hell:#E9E3F8;--gelb:#F2B33D;--text:#17131F;--grau:#4A4458;--hg:#FBF8F2;--weiss:#fff}
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:var(--hg);line-height:1.55;font-size:18px}
-  a{color:var(--lila)}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-  header.top{background:var(--lila);color:#fff}
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;flex-wrap:wrap}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#fff;text-decoration:none}
-  .logo span.mark{width:38px;height:38px;border-radius:10px;background:var(--gelb);color:var(--lila);display:flex;align-items:center;justify-content:center;font-size:16px}
-  .nav nav{display:flex;gap:18px;flex-wrap:wrap}
-  .nav nav a{color:#E4DDF7;text-decoration:none;font-size:16px}
-  .nav nav a:hover{color:#fff;text-decoration:underline}
-  .hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:40px 0 56px}
-  .hero-text{flex:999 1 420px;min-width:0}
-  .hero h1{font-size:clamp(40px,7vw,68px);line-height:1.02;margin:0 0 16px;letter-spacing:-.02em}
-  .hero p.lead{font-size:clamp(18px,2.4vw,22px);color:#E4DDF7;margin:0 0 28px;max-width:560px}
-  .btn{display:inline-flex;align-items:center;gap:12px;background:var(--gelb);color:var(--text);font-weight:700;font-size:20px;padding:16px 26px;border-radius:14px;text-decoration:none;min-height:56px}
-  .btn:hover{background:#ffc75a}
-  .btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
-  .meta{margin-top:12px;font-size:15px;color:#D6CCF2}
-  .qrbox{flex:1 1 240px;max-width:280px;background:#fff;color:var(--text);border-radius:20px;padding:22px;text-align:center}
-  .qrbox svg{width:100%;max-width:200px;height:auto;display:block;margin:10px auto}
-  .qrbox strong{display:block;font-size:18px;color:var(--lila)}
-  .qrbox small{display:block;font-size:14px;color:var(--grau)}
-  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-  .badge{border:2px solid #fff;border-radius:999px;padding:5px 14px;font-size:15px;font-weight:700}
-  section{padding:56px 0}
-  section h2{font-size:clamp(28px,4vw,38px);margin:0 0 10px;color:var(--lila);line-height:1.15}
-  section p.intro{margin:0 0 28px;color:var(--grau);max-width:680px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-  .card{background:#fff;border-radius:16px;padding:22px;border:1px solid #E4DDF7}
-  .card h3{margin:10px 0 6px;font-size:20px}
-  .card p{margin:0;color:var(--grau);font-size:16px}
-  .card svg{width:34px;height:34px}
-  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
-  .steps li{counter-increment:s;background:#fff;border-radius:16px;padding:18px 20px 18px 74px;position:relative;border:1px solid #E4DDF7}
-  .steps li::before{content:counter(s);position:absolute;left:20px;top:16px;width:38px;height:38px;border-radius:50%;background:var(--lila);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-  .steps li strong{display:block;font-size:19px}
-  .steps li span{color:var(--grau);font-size:16px}
-  .faq details{background:#fff;border-radius:14px;padding:16px 20px;border:1px solid #E4DDF7;margin-bottom:12px}
-  .faq summary{font-weight:700;cursor:pointer;font-size:18px}
-  .faq details p{margin:10px 0 0;color:var(--grau);font-size:16px}
-  .alt{background:#fff}
-  .notruf{background:var(--gelb);padding:22px 0}
-  .notruf p{margin:0;font-size:clamp(20px,3vw,26px);font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-  .notruf a{color:var(--text)}
-  footer{background:var(--text);color:#D9D4E3;padding:40px 0;font-size:15px}
-  footer a{color:#fff}
-  .legal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
-  .legal h3{color:#fff;margin:0 0 8px;font-size:18px}
-  .legal p{margin:0 0 10px}
-  .placeholder{background:#FFF3C4;color:#17131F;padding:0 4px;border-radius:4px}
-</style>
+<title>SB-Help – Alle Anlaufstellen im Saarland in einer App</title>
+<meta name="description" content="Tafeln, Kleiderkammern, Schlafplätze und Beratung im Saarland: fast 70 Anlaufstellen mit Öffnungszeiten, Telefon und Weg. Kostenlose Android-App, ohne Anmeldung.">
+<meta name="theme-color" content="#1B0F4A">
+<meta property="og:title" content="SB-Help – Alle Anlaufstellen im Saarland in einer App">
+<meta property="og:description" content="Tafeln, Kleiderkammern, Schlafplätze und Beratung – mit Öffnungszeiten, Telefon und Weg. Kostenlos, ohne Anmeldung.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-laden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <polyline points="7 10 12 15 17 10" /> <line x1="12" x2="12" y1="15" y2="3" /></symbol>
+<symbol id="i-suche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+<symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+<symbol id="i-ort" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /> <circle cx="12" cy="10" r="3" /></symbol>
+<symbol id="i-uhr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <polyline points="12 6 12 12 16 14" /></symbol>
+<symbol id="i-essen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /> <path d="M7 2v20" /> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" /></symbol>
+<symbol id="i-kleidung" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" /></symbol>
+<symbol id="i-wohnen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" /> <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" /> <path d="M12 4v6" /> <path d="M2 18h20" /></symbol>
+<symbol id="i-tagestreff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2" /> <path d="M14 2v2" /> <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /> <path d="M6 2v2" /></symbol>
+<symbol id="i-beratung" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol>
+<symbol id="i-medizin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" /> <path d="M8 15v1a6 6 0 0 0 6 6a6 6 0 0 0 6-6v-4" /> <circle cx="20" cy="10" r="2" /></symbol>
+<symbol id="i-amt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22" /> <line x1="6" x2="6" y1="18" y2="11" /> <line x1="10" x2="10" y1="18" y2="11" /> <line x1="14" x2="14" y1="18" y2="11" /> <line x1="18" x2="18" y1="18" y2="11" /> <polygon points="12 2 20 7 4 7" /></symbol>
+<symbol id="i-teilen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3" /> <circle cx="6" cy="12" r="3" /> <circle cx="18" cy="19" r="3" /> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+<symbol id="i-druck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /> <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" /> <rect x="6" y="14" width="12" height="8" rx="1" /></symbol>
+<symbol id="i-konto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="17" x2="22" y1="8" y2="13" /> <line x1="22" x2="17" y1="8" y2="13" /></symbol>
+<symbol id="i-schild" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-handy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /> <path d="M12 18h.01" /></symbol>
+<symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+<symbol id="i-not" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18v-6a5 5 0 1 1 10 0v6" /> <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" /> <path d="M21 12h1" /> <path d="M18.5 4.5 18 5" /> <path d="M2 12h1" /> <path d="M12 2v1" /> <path d="m4.929 4.929.707.707" /> <path d="M12 12v6" /></symbol>
+<symbol id="i-pfeil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="i-weg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11" /></symbol>
+<symbol id="i-liste" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" x2="21" y1="6" y2="6" /> <line x1="8" x2="21" y1="12" y2="12" /> <line x1="8" x2="21" y1="18" y2="18" /> <line x1="3" x2="3.01" y1="6" y2="6" /> <line x1="3" x2="3.01" y1="12" y2="12" /> <line x1="3" x2="3.01" y1="18" y2="18" /></symbol>
+</svg>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<header class="top">
-  <div class="wrap">
-    <div class="nav">
-      <a class="logo" href="#"><span class="mark">SB</span>SB-Help</a>
-      <nav aria-label="Hauptnavigation">
-        <a href="#funktionen">Funktionen</a>
-        <a href="#installation">Installation</a>
-        <a href="#fragen">Fragen</a>
-        <a href="#helfen">Helfen</a>
-      </nav>
-    </div>
-    <div class="hero">
-      <div class="hero-text">
-        <h1>Hilfe finden im Saarland.</h1>
-        <p class="lead">Essen, Kleidung, ein Schlafplatz oder jemand zum Reden: SB-Help zeigt dir, wo es Hilfe gibt – und ob gerade geöffnet ist.</p>
-        <a class="btn" href="https://github.com/TatetheBot/sb-help-app/releases/latest/download/SB-Help.apk" data-goatcounter-click="download-apk" data-goatcounter-title="App-Download">
-          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
-          App kostenlos herunterladen
-        </a>
-        <div class="meta">Für Android-Handys und -Tablets · ca. 7 MB · <a href="#installation" style="color:#fff">So installierst du sie</a></div>
-        <div class="badges">
-          <span class="badge">Kostenlos</span>
-          <span class="badge">Ohne Anmeldung</span>
-          <span class="badge">Keine Datensammlung</span>
-          <span class="badge">4 Sprachen</span>
-        </div>
-      </div>
-      <div class="qrbox">
-        <strong>Am Computer?</strong>
-                <small>Öffne diese Seite auf deinem Android-Handy:<br><b>tatethebot.github.io/sb-help-app</b></small>
-      </div>
-    </div>
-  </div>
+<header class="kopf">
+  <nav class="wrap nav" aria-label="Hauptmenü">
+    <a class="logo" href="#"><span class="logo-zeichen" aria-hidden="true">SB</span>SB-Help</a>
+    <ul>
+      <li><a href="#stellen">Alle Stellen</a></li>
+      <li><a href="#app">Die App</a></li>
+      <li><a href="#helfer">Für Helfer</a></li>
+      <li><a href="#installation">Installation</a></li>
+      <li><a href="#fragen">Fragen</a></li>
+    </ul>
+    <a class="btn btn-gelb" href="https://github.com/TatetheBot/sb-help-app/releases/latest/download/SB-Help.apk" data-goatcounter-click="download-apk" data-goatcounter-title="App-Download (oben)"><svg aria-hidden="true"><use href="#i-laden"/></svg>App laden</a>
+  </nav>
 </header>
 
-<section id="funktionen">
-  <div class="wrap">
-    <h2>Das kann die App</h2>
-    <p class="intro">Alle wichtigen Hilfsangebote im Saarland an einem Ort – einfach zu bedienen, auch ohne viel Erfahrung mit dem Handy.</p>
-    <div class="grid">
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1-4 4-4 8h4"/></svg>
-        <h3>Essen, Kleidung, Schlafplatz</h3>
-        <p>Tafel, Kleiderkammern, Notschlafstellen, Wärmestube, ärztliche Hilfe und Beratung.</p>
+<main id="inhalt">
+  <section class="wrap hero" aria-labelledby="titel">
+    <div>
+      <h1 id="titel">Jede Anlaufstelle im Saarland. In einer App.</h1>
+      <p class="lead">Tafeln, Kleiderkammern, Schlafplätze und Beratung – mit Öffnungszeiten, Telefon und Weg. Für dich, für Bekannte und für deine Arbeit.</p>
+      <div class="aktion">
+        <a class="btn btn-gelb" href="https://github.com/TatetheBot/sb-help-app/releases/latest/download/SB-Help.apk" data-goatcounter-click="download-apk" data-goatcounter-title="App-Download"><svg aria-hidden="true"><use href="#i-laden"/></svg>App kostenlos laden</a>
+        <small>Für Android. Kostenlos und ohne Anmeldung.</small>
       </div>
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <h3>Jetzt geöffnet?</h3>
-        <p>Die App zeigt auf einen Blick, welche Stelle gerade offen hat.</p>
+      <p class="jetzt" aria-live="polite"><span class="punkt" aria-hidden="true"></span><span id="jetzt-text">Die Karte zeigt, wo gerade geöffnet ist.</span></p>
+    </div>
+
+    <div class="karte" id="karte">
+      <div class="legende">
+        <b class="zahl" id="anzahl">69</b>
+        <p class="unter">Anlaufstellen in der App</p>
+        <p><i class="o" aria-hidden="true"></i>Jetzt geöffnet</p>
+        <p><i aria-hidden="true"></i>Gerade zu oder Zeiten offen</p>
+        <p class="uhr" id="stand">Stand: jetzt</p>
       </div>
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
-        <h3>Entfernung &amp; Route</h3>
-        <p>Was ist in deiner Nähe? Mit einem Tipp startet die Wegbeschreibung. Dein Standort bleibt auf deinem Handy.</p>
-      </div>
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg>
-        <h3>Notfall &amp; Chats</h3>
-        <p>Wichtige Notrufnummern und kostenlose Chats mit Beratungsstellen wie der TelefonSeelsorge.</p>
-      </div>
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-        <h3>Vier Sprachen</h3>
-        <p>Deutsch, Englisch, Ukrainisch und Arabisch – umschaltbar in der App.</p></div>
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>
-        <h3>Favoriten &amp; Teilen</h3>
-        <p>Markiere wichtige Stellen mit einem Stern – sie stehen dann ganz oben. Einträge kannst du per WhatsApp &amp; Co. weiterschicken.</p>
-      </div>
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>
-        <h3>Geschichten</h3>
-        <p>Lies, wie anderen geholfen wurde – oder schick deine eigene Geschichte ein. Name und Ort nur, wenn du es ausdrücklich willst.</p>
-      </div>
-      <div class="card">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#2B1870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <h3>Deine Daten bleiben bei dir</h3>
-        <p>Keine Anmeldung, kein Konto, keine Datensammlung, keine personalisierte Werbung.</p>
+      <svg id="karte-svg" viewBox="0 0 1000 771.1" role="group" aria-label="Karte vom Saarland mit allen Anlaufstellen. Gelbe Punkte haben gerade geöffnet."><path class="k-land" d="M8.6,258.0L8.7,247.3L5.8,203.4L11.9,156.7L19.2,155.8L145.0,144.3L253.6,149.6L314.6,121.8L337.0,123.9L340.5,123.7L354.7,120.4L493.7,56.5L566.0,9.2L571.4,8.0L577.7,8.7L590.2,14.3L598.7,21.4L605.8,20.1L624.8,5.8L682.7,37.6L687.4,41.3L693.8,43.4L751.2,45.6L756.0,47.2L776.4,67.2L811.3,91.9L814.1,95.8L816.6,98.5L822.5,100.1L832.5,101.3L850.2,97.5L859.0,94.3L867.2,88.6L872.8,83.3L878.2,79.6L881.1,80.6L883.6,82.2L883.8,104.0L889.5,122.5L900.3,143.6L901.6,156.8L901.6,176.1L902.8,183.0L904.8,187.1L908.6,187.6L912.4,188.6L914.3,189.7L915.6,192.7L916.5,197.3L917.4,207.4L916.8,214.4L913.9,219.3L904.2,224.0L897.1,228.8L889.2,235.6L870.9,259.2L866.2,263.3L862.5,264.3L858.0,271.3L863.8,293.3L886.5,320.6L902.6,340.2L904.8,346.5L904.1,347.7L903.6,348.9L902.6,350.5L900.7,354.3L909.9,360.1L957.0,368.1L979.9,376.7L989.1,382.1L994.2,395.0L988.8,405.0L988.2,408.1L987.5,413.2L990.7,419.4L991.7,424.4L991.1,429.6L986.6,438.3L983.1,443.2L979.2,447.3L968.3,455.5L963.9,460.3L962.3,464.5L960.0,480.4L958.5,486.3L955.6,490.6L949.1,496.0L946.5,499.1L944.0,503.1L942.6,507.6L941.5,513.1L940.2,523.8L937.0,534.8L930.7,545.6L928.2,548.8L926.3,551.0L924.6,552.6L922.5,553.8L920.0,554.7L915.8,555.3L914.3,555.1L913.4,554.9L912.5,554.6L911.1,554.2L908.9,554.0L905.5,554.7L904.8,555.1L903.3,557.7L897.6,569.6L896.2,576.3L896.5,583.2L899.7,594.8L901.6,603.2L903.0,617.3L903.8,620.3L937.3,657.6L955.1,673.1L974.0,672.6L976.0,676.1L976.3,676.8L972.5,677.9L956.8,686.9L952.4,694.1L945.6,715.1L940.9,723.1L933.7,726.5L914.4,729.0L906.1,731.9L900.1,739.2L890.2,759.6L884.6,765.3L878.7,764.4L853.3,752.5L772.1,751.7L757.3,746.6L742.4,738.9L706.4,712.4L701.2,711.8L692.7,720.3L693.4,728.3L696.5,735.9L695.0,743.2L666.1,761.6L645.3,745.1L634.4,705.4L634.9,654.3L614.5,653.2L555.6,619.7L545.2,618.1L517.7,620.8L478.4,611.8L468.9,614.1L463.5,634.2L470.6,657.6L474.2,681.7L457.9,703.5L445.9,706.2L409.2,692.5L367.2,692.2L356.1,687.4L344.0,667.1L346.6,649.3L351.4,631.0L345.4,608.0L341.6,608.1L329.0,616.5L324.8,616.9L322.3,611.8L320.4,600.4L319.3,597.2L316.3,591.1L308.9,564.2L304.9,560.1L291.9,555.3L286.8,551.4L285.7,545.5L287.7,530.9L286.2,524.7L223.5,464.0L207.7,444.7L201.8,427.9L206.9,414.6L223.7,413.8L227.8,402.1L224.6,393.5L178.8,344.7L172.2,335.0L174.1,334.4L173.9,326.3L171.4,314.4L165.5,302.3L149.3,286.7L62.8,243.3L52.4,241.5L44.7,244.5L26.7,256.9L16.7,258.8L8.6,258.0Z"/><g class="k-orte" aria-hidden="true"><text class="k-ort" x="392" y="503" text-anchor="middle">Saarlouis</text><text class="k-ort" x="795" y="462" text-anchor="middle">Neunkirchen</text><text class="k-ort" x="945" y="488" text-anchor="middle">Homburg</text><text class="k-ort" x="785" y="286" text-anchor="middle">St. Wendel</text><text class="k-ort" x="284" y="319" text-anchor="middle">Merzig</text><text class="k-ort klein" x="494" y="596" text-anchor="middle">Völklingen</text><text class="k-ort klein" x="736" y="558" text-anchor="middle">St. Ingbert</text><text class="k-ort klein" x="540" y="368" text-anchor="middle">Lebach</text><text class="k-ort klein" x="521" y="180" text-anchor="middle">Wadern</text><text class="k-ort gross" x="623" y="660" text-anchor="middle">Saarbrücken</text></g><g id="punkte"></g></svg>
+      <div class="info" id="info" hidden role="dialog" aria-labelledby="info-name">
+        <button class="zu" type="button" aria-label="Schließen"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+        <span class="schild" id="info-schild"></span>
+        <h3 id="info-name"></h3>
+        <p class="ort" id="info-ort"></p>
+        <p class="zeit" id="info-zeit"></p>
+        <a href="#stellen" id="info-link">In der Liste ansehen</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="installation" class="alt">
+  <aside class="not" aria-label="Notfallnummern">
+    <div class="wrap">
+      <strong><svg aria-hidden="true"><use href="#i-not"/></svg>Im Notfall</strong>
+      <span>Rettung und Feuerwehr <a href="tel:112">112</a></span>
+      <span>Polizei <a href="tel:110">110</a></span>
+      <span>TelefonSeelsorge, kostenlos und rund um die Uhr <a href="tel:08001110111">0800 111 0 111</a></span>
+    </div>
+  </aside>
+
+  <section class="abschnitt" id="stellen" aria-labelledby="stellen-titel">
+    <div class="wrap">
+      <div class="kopfzeile">
+        <h2 id="stellen-titel">Alle Anlaufstellen. Mit Zeiten von heute.</h2>
+        <p>Das ist dieselbe Liste wie in der App. Sie wird laufend geprüft und ergänzt. Grün heißt: Hier ist gerade offen.</p>
+      </div>
+
+      <div class="filter">
+        <label class="suche"><svg aria-hidden="true"><use href="#i-suche"/></svg><span class="sr">Suchen</span>
+          <input id="suche" type="search" placeholder="Ort, Name oder Thema, z.&nbsp;B. Neunkirchen" autocomplete="off" spellcheck="false"></label>
+      </div>
+      <div class="chips" role="group" aria-label="Nach Thema filtern">
+        <button class="chip" type="button" data-kat="Essen" aria-pressed="false"><svg aria-hidden="true"><use href="#i-essen"/></svg>Essen</button>
+        <button class="chip" type="button" data-kat="Kleidung" aria-pressed="false"><svg aria-hidden="true"><use href="#i-kleidung"/></svg>Kleidung</button>
+        <button class="chip" type="button" data-kat="Wohnen" aria-pressed="false"><svg aria-hidden="true"><use href="#i-wohnen"/></svg>Schlafen und Wohnen</button>
+        <button class="chip" type="button" data-kat="Tagestreff" aria-pressed="false"><svg aria-hidden="true"><use href="#i-tagestreff"/></svg>Tagestreff</button>
+        <button class="chip" type="button" data-kat="Beratung" aria-pressed="false"><svg aria-hidden="true"><use href="#i-beratung"/></svg>Beratung</button>
+        <button class="chip" type="button" data-kat="Medizin" aria-pressed="false"><svg aria-hidden="true"><use href="#i-medizin"/></svg>Medizin</button>
+        <button class="chip" type="button" data-kat="Amt" aria-pressed="false"><svg aria-hidden="true"><use href="#i-amt"/></svg>Amt</button>
+        <button class="chip chip-offen" type="button" id="nur-offen" aria-pressed="false"><svg aria-hidden="true"><use href="#i-uhr"/></svg>Nur jetzt geöffnet</button>
+      </div>
+      <p class="treffer" id="treffer" aria-live="polite"></p>
+      <ul class="liste" id="liste">
+        <li class="leer"><b>Die Liste lädt …</b><br>Falls hier nichts erscheint: In der App ist alles drin.</li>
+      </ul>
+      <div class="mehr" id="mehr" hidden><button class="btn btn-rand" type="button">Alle anzeigen</button></div>
+      <p class="quelle">Alle Angaben ohne Gewähr. Feiertage und Schließtage sind eingetragen, soweit sie bekannt sind. Etwas stimmt nicht? Schreib uns an <a href="mailto:sb.help.support@gmail.com?subject=Fehler%20in%20der%20Liste">sb.help.support@gmail.com</a> oder tippe in der App bei der Stelle auf „Fehler melden“.</p>
+    </div>
+  </section>
+
+  <section class="abschnitt tief" id="app" aria-labelledby="app-titel">
+    <div class="wrap">
+      <div class="kopfzeile">
+        <h2 id="app-titel">In der Hosentasche, wenn es drauf ankommt.</h2>
+        <p>Die App zeigt die Stellen in deiner Nähe zuerst. Mit einem Tipp rufst du an oder startest den Weg. Auch auf Englisch, Ukrainisch und Arabisch.</p>
+      </div>
+      <div class="handys">
+        <figure class="handy">
+          <div class="rahmen"><img src="assets/img/app-liste.webp" width="600" height="1122" alt="App-Ansicht: Liste der Anlaufstellen mit Suchfeld und Themen" loading="lazy" decoding="async"></div>
+          <figcaption><b>Finden</b><span>Suchen, nach Thema filtern, sehen, was gerade offen hat.</span></figcaption>
+        </figure>
+        <figure class="handy">
+          <div class="rahmen"><img src="assets/img/app-detail.webp" width="600" height="1122" alt="App-Ansicht: Detailseite einer Stelle mit Öffnungszeiten der ganzen Woche" loading="lazy" decoding="async"></div>
+          <figcaption><b>Hingehen</b><span>Alle Zeiten der Woche, Adresse, Anruf und Weg auf einen Blick.</span></figcaption>
+        </figure>
+        <figure class="handy">
+          <div class="rahmen"><img src="assets/img/app-notfall.webp" width="600" height="1122" alt="App-Ansicht: Notfall-Seite mit wichtigen Telefonnummern" loading="lazy" decoding="async"></div>
+          <figcaption><b>Im Notfall</b><span>Die wichtigsten Nummern sind immer nur einen Tipp entfernt.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt" id="helfer" aria-labelledby="helfer-titel">
+    <div class="wrap">
+      <div class="kopfzeile">
+        <h2 id="helfer-titel">Für alle, die anderen helfen.</h2>
+        <p>Sozialarbeit, Beratungsstellen, Ehrenamt, Kirchengemeinden: Gib SB-Help an die Menschen weiter, mit denen du arbeitest. Das kostet dich eine Minute.</p>
+      </div>
+      <div class="helfer">
+        <div class="aushang-karte">
+          <div>
+            <h3>Ein Aushang mit Abreiß-Zetteln.</h3>
+            <p>Zum Ausdrucken für Wartezimmer, Schwarzes Brett und Ausgabestelle. Mit QR-Code und Zetteln zum Mitnehmen.</p>
+            <a class="btn btn-lila" href="aushang.html"><svg aria-hidden="true"><use href="#i-druck"/></svg>Aushang öffnen</a>
+          </div>
+          <div class="mini-zettel" aria-hidden="true">
+            <b>Hilfe finden im Saarland</b>
+            <p>Tafeln, Kleidung, Schlafplätze, Beratung. Kostenlos.</p>
+            <div class="abriss"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="helfer-rechts">
+          <div class="kachel">
+            <h3>Link weitergeben</h3>
+            <p>Per WhatsApp, SMS oder E-Mail. Der Link führt direkt zu dieser Seite.</p>
+            <div class="knoepfe">
+              <button class="btn btn-gelb btn-klein" type="button" id="teilen"><svg aria-hidden="true"><use href="#i-teilen"/></svg>Link teilen</button>
+            </div>
+            <p class="geteilt" id="geteilt" aria-live="polite"></p>
+          </div>
+          <div class="kachel">
+            <h3>Eine Stelle fehlt?</h3>
+            <p>Du kennst ein Angebot, das noch nicht drin ist? Schick uns Name, Adresse und Zeiten.</p>
+            <div class="knoepfe">
+              <a class="btn btn-rand btn-klein" href="mailto:sb.help.support@gmail.com?subject=Neue%20Anlaufstelle%20f%C3%BCr%20SB-Help"><svg aria-hidden="true"><use href="#i-mail"/></svg>Stelle melden</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="versprechen">
+        <div><svg aria-hidden="true"><use href="#i-konto"/></svg><h3>Kein Konto</h3><p>Herunterladen, öffnen, fertig. Niemand muss sich anmelden.</p></div>
+        <div><svg aria-hidden="true"><use href="#i-schild"/></svg><h3>Keine Datensammlung</h3><p>Favoriten und Standort bleiben auf dem Handy. Die App schickt nichts davon weg.</p></div>
+        <div><svg aria-hidden="true"><use href="#i-handy"/></svg><h3>Immer aktuell</h3><p>Neue Stellen und Zeiten kommen von selbst in die App, ganz ohne Update.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt tief" id="installation" aria-labelledby="inst-titel">
+    <div class="wrap">
+      <div class="kopfzeile">
+        <h2 id="inst-titel">In vier Schritten auf dem Handy.</h2>
+        <p>Die App kommt nicht aus dem Play Store, sondern direkt von hier. Deshalb fragt Android einmal nach. Das ist normal.</p>
+      </div>
+      <ol class="schritte">
+        <li><span class="nr" aria-hidden="true">1</span><h3>Herunterladen</h3><p>Tippe auf „App kostenlos laden“. Die Datei heißt SB-Help.apk.</p></li>
+        <li><span class="nr" aria-hidden="true">2</span><h3>Öffnen</h3><p>Öffne die Datei in den Downloads oder direkt aus dem Hinweis oben.</p></li>
+        <li><span class="nr" aria-hidden="true">3</span><h3>Erlauben</h3><p>Android fragt, ob du Apps aus dieser Quelle zulassen willst. Tippe auf „Zulassen“.</p></li>
+        <li><span class="nr" aria-hidden="true">4</span><h3>Installieren</h3><p>Tippe auf „Installieren“. Danach findest du SB-Help bei deinen Apps.</p></li>
+      </ol>
+      <div class="unter-schritte">
+        <div class="warnung">
+          <svg aria-hidden="true"><use href="#i-warn"/></svg>
+          <div><h3>Warnung von Google Play Protect?</h3><p>Das kommt bei Apps außerhalb des Play Stores vor. Tippe auf „Mehr Details“ und dann auf „Trotzdem installieren“. Lade die App nur von dieser Seite.</p></div>
+        </div>
+        <div class="qr">
+          <svg viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR-Code zu tatethebot.github.io/sb-help-app"><path fill="currentColor" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM11 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM24 8h1v1h-1zM27 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM25 9h1v1h-1zM28 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM10 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM2 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM27 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM13 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM5 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM0 16h1v1h-1zM1 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM16 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM1 19h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM11 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM16 25h1v1h-1zM20 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1z"/></svg>
+          <div><h3>Am Computer?</h3><p>Scanne den Code mit dem Handy.<b>tatethebot.github.io/sb-help-app</b></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt" id="fragen" aria-labelledby="fragen-titel">
+    <div class="wrap fragen-raster">
+      <h2 id="fragen-titel">Häufige Fragen</h2>
+      <div class="fragen">
+        <details><summary>Kostet die App etwas?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Nein. SB-Help ist kostenlos und ohne Abo. Du musst dich nicht anmelden. Es ist ein ehrenamtliches Projekt aus dem Saarland.</p></details>
+        <details><summary>Gibt es die App auch für das iPhone?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Im Moment nur für Android. Auf dem iPhone kannst du die Liste oben auf dieser Seite nutzen. Sie zeigt dieselben Stellen.</p></details>
+        <details><summary>Was passiert mit meinen Daten?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Die App braucht kein Konto. Favoriten und Standort bleiben auf deinem Handy. Den Standort nutzt die App nur, um nahe Stellen zuerst zu zeigen, und nur, wenn du es erlaubst. Mehr steht im <a href="datenschutz.html">Datenschutz der App</a>.</p></details>
+        <details><summary>Wie aktuell sind die Angaben?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Die Liste wird laufend gepflegt. Neue Stellen, Zeiten und Schließtage kommen beim Öffnen der App von selbst dazu. Ruf im Zweifel kurz an, bevor du losgehst.</p></details>
+        <details><summary>Ein Eintrag stimmt nicht. Was tun?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Öffne die Stelle in der App und tippe auf „Fehler melden“. Oder schreib an <a href="mailto:sb.help.support@gmail.com">sb.help.support@gmail.com</a>. Wir korrigieren das so schnell wie möglich.</p></details>
+        <details><summary>In welchen Sprachen gibt es die App?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Auf Deutsch, Englisch, Ukrainisch und Arabisch. Die Sprache stellst du oben in der App um.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="schluss" aria-labelledby="schluss-titel">
+    <div class="wrap">
+      <div>
+        <h2 id="schluss-titel">Hilfe ist näher, als du denkst.</h2>
+        <p>Lade SB-Help und gib die App an jemanden weiter, der sie braucht.</p>
+      </div>
+      <a class="btn" href="https://github.com/TatetheBot/sb-help-app/releases/latest/download/SB-Help.apk" data-goatcounter-click="download-apk" data-goatcounter-title="App-Download (unten)"><svg aria-hidden="true"><use href="#i-laden"/></svg>App kostenlos laden</a>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
   <div class="wrap">
-    <h2>So installierst du die App</h2>
-    <p class="intro">Die App gibt es (noch) nicht im Play Store. Die Installation dauert trotzdem nur eine Minute.</p>
-    <ol class="steps">
-      <li><strong>Download antippen</strong><span>Tippe auf dem Android-Handy oben auf „App kostenlos herunterladen“.</span></li>
-      <li><strong>Datei öffnen</strong><span>Wenn der Download fertig ist, tippe auf „Öffnen“ – oder öffne „SB-Help.apk“ in deinen Downloads.</span></li>
-            <li><strong>Installation erlauben</strong><span>Beim ersten Mal fragt Android, ob du Apps aus dieser Quelle (z. B. Chrome) erlauben willst. Tippe auf „Einstellungen“ und schalte es ein.</span></li>
-      <li><strong>Installieren – fertig</strong><span>Tippe auf „Installieren“. Die App heißt auf deinem Handy „SB-Help“.</span></li>
-    </ol>
-  </div>
-</section>
+    <div class="fuss-spalten">
+      <div>
+        <a class="logo" href="#"><span class="logo-zeichen" aria-hidden="true">SB</span>SB-Help</a>
+        <p>Der Hilfefinder für das Saarland. Ein ehrenamtliches Projekt.</p>
+      </div>
+      <div>
+        <h3>App</h3>
+        <ul>
+          <li><a href="https://github.com/TatetheBot/sb-help-app/releases/latest/download/SB-Help.apk" data-goatcounter-click="download-apk" data-goatcounter-title="App-Download (Fußzeile)">Herunterladen</a></li>
+          <li><a href="#installation">Installation</a></li>
+          <li><a href="aushang.html">Aushang zum Drucken</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Kontakt</h3>
+        <ul>
+          <li><a href="mailto:sb.help.support@gmail.com">sb.help.support@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/sb.help_official/" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1MCG4ec1Cb/" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@sbhelp13" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Rechtliches</h3>
+        <ul>
+          <li><a href="#impressum">Impressum</a></li>
+          <li><a href="#datenschutz">Datenschutz</a></li>
+          <li><a href="datenschutz.html">Datenschutz der App</a></li>
+          <li><a href="#" onclick="sbhZeigeBanner();return false;">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
 
-<section id="fragen">
-  <div class="wrap faq">
-    <h2>Häufige Fragen</h2>
-    <p class="intro">Ehrliche Antworten zu den wichtigsten Fragen.</p>
-    <details>
-      <summary>Warum warnt mein Handy bei der Installation?</summary>
-      <p>Android warnt bei jeder App, die nicht aus dem Play Store kommt. Das ist normal und keine Aussage über diese App. SB-Help braucht nur Internet (für die Chats) und – wenn du es erlaubst – deinen ungefähren Standort für die Entfernung.</p>
-    </details>
-    <details>
-      <summary>Kostet die App etwas?</summary>
-      <p>Nein. Die App ist komplett kostenlos. Es gibt keine Abos und keine Käufe in der App.</p>
-    </details>
-    <details>
-      <summary>Was passiert mit meinen Daten?</summary>
-      <p>Die App sammelt keine Daten und hat keine Anmeldung. Dein Standort wird nur auf deinem Handy verwendet. Wenn du einen Chat öffnest, gilt der Datenschutz der jeweiligen Beratungsstelle.</p>
-    </details>
-    <details>
-      <summary>Gibt es die App für iPhone?</summary>
-      <p>Leider noch nicht. Die App läuft nur auf Android-Handys und -Tablets.</p>
-    </details>
-    <details>
-      <summary>Wie bekomme ich Updates?</summary>
-      <p>In der App unter „Mehr“ → „Nach Updates suchen“. Die neue Version einfach herunterladen und installieren – die alte wird ersetzt.</p>
-    </details>
-    <details>
-      <summary>Ein Eintrag stimmt nicht mehr?</summary>
-      <p>Öffnungszeiten ändern sich manchmal. Schreib an <a href="mailto:sb.help.support@gmail.com">sb.help.support@gmail.com</a> – danke!</p>
-    </details>
-  </div>
-</section>
-
-<section id="helfen" class="alt">
-  <div class="wrap">
-    <h2>Du möchtest helfen?</h2>
-    <p class="intro">In der App findest du unter „Helfen“, wie du Vereine in Saarbrücken unterstützen kannst: mit Geld, mit Sachspenden oder als Ehrenamtliche*r.</p>
-    <p style="margin:0">Du arbeitest bei einer Hilfsorganisation oder Beratungsstelle? Empfiehl die App gern weiter – oder schreib mir, wenn dein Angebot fehlt: <a href="mailto:sb.help.support@gmail.com">sb.help.support@gmail.com</a></p><p style="margin:16px 0 0"><b>Folge SB-Help:</b> <a href="https://www.instagram.com/sb.help_official/">Instagram</a> · <a href="https://www.facebook.com/share/1MCG4ec1Cb/">Facebook</a> · <a href="https://www.tiktok.com/@sbhelp13">TikTok</a></p>
-  </div>
-</section>
-<div class="notruf">
-  <div class="wrap">
-    <p><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#17131F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Im Notfall: <a href="tel:112">112</a> Rettungsdienst · <a href="tel:110">110</a> Polizei</p>
-  </div>
-</div>
-
-<footer>
-  <div class="wrap legal">
+    <div class="recht">
     <div id="impressum">
       <h3>Impressum</h3>
       <p>Angaben gemäß § 5 DDG</p>
@@ -223,15 +300,19 @@
       <p><b>Deine Rechte:</b> Du hast das Recht auf Auskunft, Berichtigung, Löschung und Beschwerde bei einer Datenschutz-Aufsichtsbehörde.</p>
       <p>Die Datenschutzerklärung der App findest du in der App unter „Mehr“ → „Datenschutz“.</p>
     </div>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 SB-Help. Angaben ohne Gewähr.</span>
+      <span>Im Notfall: <a href="tel:112">112</a></span>
+    </div>
   </div>
-  <div class="wrap" style="margin-top:24px;color:#A9A2B8;font-size:14px">© 2026 SB-Help · Hilfe finden im Saarland · <a href="#" onclick="sbhZeigeBanner();return false;" style="color:#A9A2B8">Cookie-Einstellungen</a></div>
 </footer>
 
-<div id="sbh-consent" role="dialog" aria-live="polite" aria-label="Einwilligung Statistik" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:620px;margin:0 auto;background:#fff;color:#17131F;border:2px solid #2B1870;border-radius:16px;padding:18px 18px 16px;box-shadow:0 8px 30px rgba(0,0,0,.25);font-size:16px;line-height:1.45">
-  <p style="margin:0 0 12px"><b>Darf ich Besuche mit Google Analytics auswerten?</b><br>Das hilft mir zu verstehen, wie die Seite genutzt wird. Dabei setzt Google Cookies, und Daten können in die USA gehen. Die App selbst ist davon nicht betroffen. <a href="#datenschutz">Mehr erfahren</a></p>
-  <div style="display:flex;gap:10px;flex-wrap:wrap">
-    <button type="button" onclick="sbhEntscheidung('nein')" style="flex:1 1 140px;min-height:48px;font-size:16px;font-weight:700;border-radius:12px;border:2px solid #2B1870;background:#fff;color:#2B1870;cursor:pointer">Ablehnen</button>
-    <button type="button" onclick="sbhEntscheidung('ja')" style="flex:1 1 140px;min-height:48px;font-size:16px;font-weight:700;border-radius:12px;border:2px solid #2B1870;background:#2B1870;color:#fff;cursor:pointer">Statistik erlauben</button>
+<div id="sbh-consent" role="dialog" aria-live="polite" aria-label="Einwilligung Statistik">
+  <p><b>Darf ich Besuche mit Google Analytics auswerten?</b><br>Das hilft mir zu verstehen, wie die Seite genutzt wird. Dabei setzt Google Cookies, und Daten können in die USA gehen. Die App selbst ist davon nicht betroffen. <a href="#datenschutz">Mehr erfahren</a></p>
+  <div class="knoepfe">
+    <button type="button" onclick="sbhEntscheidung('nein')">Ablehnen</button>
+    <button type="button" class="ja" onclick="sbhEntscheidung('ja')">Statistik erlauben</button>
   </div>
 </div>
 <script>
@@ -271,8 +352,7 @@
   else if(e!=='nein'){document.addEventListener('DOMContentLoaded',function(){window.sbhZeigeBanner()})}
 })();
 </script>
-
+<script src="assets/app.js" defer></script>
 <script data-goatcounter="https://sbhelp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-
 </body>
 </html>
