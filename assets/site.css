@@ -205,6 +205,8 @@ h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.005em}
 .mini-zettel .abriss span:nth-child(3){visibility:hidden}
 .helfer-rechts{display:grid;gap:20px}
 .kachel{background:var(--flaeche);border-radius:28px;padding:30px}
+.forum-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.kachel p a{color:inherit;font-weight:700}
 .kachel h3{font-size:22px;margin-bottom:8px}
 .kachel p{color:var(--text2);margin-bottom:18px}
 .kachel .knoepfe{display:flex;flex-wrap:wrap;gap:10px}
@@ -280,7 +282,7 @@ h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.005em}
 @media (max-width:1060px){
   .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding-bottom:56px}
   .karte{margin-right:0}
-  .kopfzeile,.helfer,.unter-schritte,.fragen-raster,.recht{grid-template-columns:minmax(0,1fr)}
+  .kopfzeile,.forum-raster,.helfer,.unter-schritte,.fragen-raster,.recht{grid-template-columns:minmax(0,1fr)}
   .fragen-raster h2{position:static}
   .liste{grid-template-columns:minmax(0,1fr)}
   .schritte{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
