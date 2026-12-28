@@ -39,6 +39,7 @@
 <symbol id="i-not" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18v-6a5 5 0 1 1 10 0v6" /> <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" /> <path d="M21 12h1" /> <path d="M18.5 4.5 18 5" /> <path d="M2 12h1" /> <path d="M12 2v1" /> <path d="m4.929 4.929.707.707" /> <path d="M12 12v6" /></symbol>
 <symbol id="i-pfeil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
 <symbol id="i-weg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11" /></symbol>
+<symbol id="i-karte" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol>
 <symbol id="i-liste" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" x2="21" y1="6" y2="6" /> <line x1="8" x2="21" y1="12" y2="12" /> <line x1="8" x2="21" y1="18" y2="18" /> <line x1="3" x2="3.01" y1="6" y2="6" /> <line x1="3" x2="3.01" y1="12" y2="12" /> <line x1="3" x2="3.01" y1="18" y2="18" /></symbol>
 </svg>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -47,6 +48,7 @@
   <nav class="wrap nav" aria-label="Hauptmenü">
     <a class="logo" href="#"><span class="logo-zeichen" aria-hidden="true">SB</span>SB-Help</a>
     <ul>
+      <li><a href="#neu">Neu</a></li>
       <li><a href="#stellen">Alle Stellen</a></li>
       <li><a href="#app">Die App</a></li>
       <li><a href="#helfer">Für Helfer</a></li>
@@ -61,6 +63,7 @@
 <main id="inhalt">
   <section class="wrap hero" aria-labelledby="titel">
     <div>
+      <a class="neu-band" href="#neu"><b>Neu</b>Version 1.12: Die ganze Saarland-Karte in der App<svg aria-hidden="true"><use href="#i-pfeil"/></svg></a>
       <h1 id="titel">Jede Anlaufstelle im Saarland. In einer App.</h1>
       <p class="lead">Tafeln, Kleiderkammern, Schlafplätze und Beratung – mit Öffnungszeiten, Telefon und Weg. Für dich, für Bekannte und für deine Arbeit.</p>
       <div class="aktion">
@@ -98,6 +101,31 @@
       <span>TelefonSeelsorge, kostenlos und rund um die Uhr <a href="tel:08001110111">0800 111 0 111</a></span>
     </div>
   </aside>
+
+  <section class="abschnitt" id="neu" aria-labelledby="neu-titel">
+    <div class="wrap neu-raster">
+      <div>
+        <p class="neu-marke">Neu in Version 1.12</p>
+        <h2 id="neu-titel">Das ganze Saarland auf einer Karte.</h2>
+        <p class="neu-lead">Kein Google Maps mehr nötig: Die App zeigt jetzt alle Hilfestellen auf einer echten Straßenkarte. Antippen, ansehen, losgehen.</p>
+        <ul class="neu-liste">
+          <li><svg aria-hidden="true"><use href="#i-karte"/></svg><div><h3>Straßenkarte mit allen Stellen</h3><p>Jede Stelle mit eigenem Symbol: Essen, Kleidung, Schlafen, Beratung und mehr. Gelber Rand heißt: jetzt geöffnet.</p></div></li>
+          <li><svg aria-hidden="true"><use href="#i-uhr"/></svg><div><h3>Filter direkt auf der Karte</h3><p>Nur Essen? Nur, was gerade offen hat? Ein Tipp, und die Karte zeigt genau das.</p></div></li>
+          <li><svg aria-hidden="true"><use href="#i-ort"/></svg><div><h3>Wo bin ich, was ist in der Nähe?</h3><p>Auf Wunsch zeigt ein blauer Punkt deinen Standort. Er bleibt auf deinem Handy.</p></div></li>
+          <li><svg aria-hidden="true"><use href="#i-amt"/></svg><div><h3>Bürgerämter aus allen 52 Gemeinden</h3><p>Ausweis, Anmeldung, Meldebescheinigung: Adresse, Telefon und Zeiten von jedem Bürgeramt im Saarland.</p></div></li>
+          <li><svg aria-hidden="true"><use href="#i-beratung"/></svg><div><h3>Forum direkt in der App</h3><p>Fragen stellen, Tipps teilen, anderen helfen. Unter „Mehr“ geht es mit einem Tipp ins Forum.</p></div></li>
+        </ul>
+        <div class="aktion">
+          <a class="btn btn-gelb" href="https://github.com/TatetheBot/sb-help-app/releases/latest/download/SB-Help.apk" data-goatcounter-click="download-apk" data-goatcounter-title="App-Download (Neu 1.12)"><svg aria-hidden="true"><use href="#i-laden"/></svg>Version 1.12 laden</a>
+          <small>Kostenlos, ohne Anmeldung. Schon installiert? Einfach drüber installieren, deine Favoriten bleiben.</small>
+        </div>
+      </div>
+      <figure class="handy neu-handy">
+        <div class="rahmen"><img src="assets/img/app-karte.webp" width="600" height="1122" alt="App-Ansicht: Karte vom Saarland mit allen Essens-Stellen als Symbole, oben Filter wie „Nur jetzt geöffnet“ und „Essen“" loading="lazy" decoding="async"></div>
+        <figcaption><b>Die neue Karte</b><span>Hier mit Filter „Essen“: alle Stellen mit Essen im Saarland auf einen Blick.</span></figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section class="abschnitt" id="stellen" aria-labelledby="stellen-titel">
     <div class="wrap">
@@ -191,7 +219,7 @@
       </div>
       <div class="versprechen">
         <div><svg aria-hidden="true"><use href="#i-konto"/></svg><h3>Kein Konto</h3><p>Herunterladen, öffnen, fertig. Niemand muss sich anmelden.</p></div>
-        <div><svg aria-hidden="true"><use href="#i-schild"/></svg><h3>Keine Datensammlung</h3><p>Favoriten und Standort bleiben auf dem Handy. Die App schickt nichts davon weg.</p></div>
+        <div><svg aria-hidden="true"><use href="#i-schild"/></svg><h3>Keine persönlichen Daten</h3><p>Favoriten und Standort bleiben auf dem Handy. Die App schickt nichts davon weg.</p></div>
         <div><svg aria-hidden="true"><use href="#i-handy"/></svg><h3>Immer aktuell</h3><p>Neue Stellen und Zeiten kommen von selbst in die App, ganz ohne Update.</p></div>
       </div>
     </div>
