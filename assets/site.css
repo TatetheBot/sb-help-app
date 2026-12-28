@@ -328,3 +328,19 @@ h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.005em}
   .fuss-spalten{grid-template-columns:1fr 1fr}
   .fuss-spalten>div:first-child{grid-column:1/-1}
 }
+
+/* Neu in 1.12 */
+.neu-band{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(242,179,61,.12);border:1px solid rgba(242,179,61,.4);color:var(--text);font-size:15px;font-weight:600;text-decoration:none}
+.neu-band b{background:var(--gelb);color:var(--ink);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.neu-band svg{width:16px;height:16px;color:var(--gelb)}
+.neu-band:hover{border-color:var(--gelb)}
+.neu-raster{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center}
+.neu-marke{color:var(--gelb);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;margin-bottom:12px}
+.neu-lead{color:var(--text2);font-size:19px;line-height:1.55;max-width:32em;margin:18px 0 32px}
+.neu-liste{list-style:none;padding:0;margin:0 0 36px;display:grid;gap:22px}
+.neu-liste li{display:flex;gap:16px;align-items:flex-start}
+.neu-liste svg{width:26px;height:26px;color:var(--gelb);flex:none;margin-top:2px}
+.neu-liste h3{font-size:19px}
+.neu-liste p{color:var(--text2);margin-top:4px}
+.neu-handy{margin:0}
+@media (max-width:860px){.neu-raster{grid-template-columns:minmax(0,1fr);gap:48px}}
