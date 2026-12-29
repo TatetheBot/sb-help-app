@@ -1,7 +1,7 @@
 {
   "nummer": 1,
-  "bis": "2026-12-31",
-  "titel": { "de": "👋 Test von SB-Help", "en": "", "uk": "", "ar": "" },
-  "text": { "de": "Deine erste eigene Nachricht funktioniert!", "en": "", "uk": "", "ar": "" },
+  "bis": "2026-12-28",
+  "titel": { "de": "SB-Help", "en": "", "uk": "", "ar": "" },
+  "text": { "de": "Zurzeit gibt es keine neue Nachricht.", "en": "", "uk": "", "ar": "" },
   "link": ""
 }
