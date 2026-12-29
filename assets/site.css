@@ -342,5 +342,11 @@ h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.005em}
 .neu-liste svg{width:26px;height:26px;color:var(--gelb);flex:none;margin-top:2px}
 .neu-liste h3{font-size:19px}
 .neu-liste p{color:var(--text2);margin-top:4px}
-.neu-handy{margin:0}
+.neu-melden{margin:0 auto;max-width:380px;width:100%;text-align:center}
+.neu-melden img{display:block;width:62%;height:auto;margin:0 auto;border-radius:23%}
+.meldung{position:relative;margin-top:22px;padding:16px 20px;border-radius:22px;background:var(--papier);color:var(--ink);text-align:left;box-shadow:0 24px 50px -24px rgba(0,0,0,.9)}
+.meldung small{display:block;color:var(--grau);font-size:14px}
+.meldung b{display:block;font-size:18px;font-weight:800;margin:2px 0}
+.meldung span{font-size:16px}
+.neu-melden figcaption{margin-top:16px;color:var(--text2);font-size:15px}
 @media (max-width:860px){.neu-raster{grid-template-columns:minmax(0,1fr);gap:48px}}
