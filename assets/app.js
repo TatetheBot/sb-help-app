@@ -329,6 +329,16 @@
   }
 
   /* ---------- Start ---------- */
+  // Wer über einen Link wie sb-help.de/#helfer kommt, würde danebenlanden, sobald die Liste die Seite verlängert.
+  var bewegt = false;
+  ['wheel', 'touchmove', 'keydown'].forEach(function (art) {
+    addEventListener(art, function () { bewegt = true; }, { once: true, passive: true });
+  });
+  function zurueckZumZiel() {
+    var ziel = location.hash.length > 1 ? $(location.hash.slice(1)) : null;
+    if (ziel && !bewegt) ziel.scrollIntoView({ behavior: 'instant' });
+  }
+
   verbinde();
   Promise.all([
     holeJson('assets/data/eingebaut.json').catch(function () { return { angebote: [] }; }),
@@ -340,6 +350,7 @@
     karte = r[2];
     baueKarte();
     malAlles();
+    zurueckZumZiel();
     setInterval(malAlles, 60000);
   });
 })();
